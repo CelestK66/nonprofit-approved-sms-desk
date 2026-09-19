@@ -1,0 +1,20 @@
+{
+  "name": "nonprofit-approved-sms-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/campaign_message_server.ts",
+    "demo": "tsx scripts/send_campaign_batch.ts",
+    "test": "tsx --test test/campaign_message_policy.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
